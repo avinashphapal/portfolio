@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep the assets folder beside index.html. All project visuals are extracted from the uploaded Black Book PDF. Replace [Your Name], [College Name], and [Email / Phone] in index.html before publishing.
